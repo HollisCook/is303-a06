@@ -1,0 +1,20 @@
+I used the employee survey dataset from the assignment which had 9 columns and 51 rows including the headers which were:
+employee_id
+department
+role
+years_at_company
+satisfaction_1_10
+work_life_balance_1_10
+growth_opportunities_1_10
+would_recommend
+salary_range
+
+The key columns that I used were department (what part of the company the employee works at) and satisfaction
+ (scored from 1-10). I learned that marketing scored highest with a score of 6.12 and the lowest was 
+ operations with a score of 4.86. From my understanding their are two areas that are misleading about my 
+ scores. 1: I don't know from the data if a score of 1 was good or bad. Both scores are fairly low 
+ numerically on the scale of 1 - 10 which could be really good or really really bad. 2: The averages don't 
+ reflect the responses. Most answers were really low or really high which means some employees are having a 
+ really satisfactory time and some aren't. If I continued with the code my next step would be to show how 
+ many times each department got which number and then show what roles gave the highest and lowest numbers on
+average.
